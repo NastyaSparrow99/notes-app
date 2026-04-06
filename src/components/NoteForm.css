@@ -1,0 +1,41 @@
+.note-form {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.note-input {
+  width: 100%;
+  min-height: 120px;
+  padding: 16px;
+  border: 1px solid #d7dbe2;
+  border-radius: 14px;
+  font-size: 16px;
+  font-family: inherit;
+  resize: none;
+  outline: none;
+  background-color: #ffffff;
+}
+
+.note-input:focus {
+  border-color: #7c8cff;
+}
+
+.add-button {
+  width: fit-content;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 12px;
+  background-color: #6c63ff;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #5a52e8;
+}

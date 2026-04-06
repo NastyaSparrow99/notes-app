@@ -1,0 +1,45 @@
+.note-card {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e3e6ec;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.note-text {
+  margin: 0;
+  font-size: 16px;
+  color: #222;
+  text-align: left;
+  flex: 1;
+}
+
+.note-text.done {
+  text-decoration: line-through;
+  color: #8b8b8b;
+}
+
+.status-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #eceffd;
+  color: #3f4ab8;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.status-button:hover {
+  background-color: #dde3ff;
+}
+
+.status-button.done-btn {
+  background-color: #dff4e7;
+  color: #267a46;
+}

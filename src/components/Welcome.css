@@ -1,0 +1,18 @@
+h1{
+    color:black;
+}
+.welcome-button {
+  width: fit-content;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 12px;
+  background-color: #6c63ff;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.welcome-button:hover {
+  background-color: #5a52e8;
+}
